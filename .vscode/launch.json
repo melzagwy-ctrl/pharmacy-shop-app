@@ -1,0 +1,80 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Pharmacy Both flavors (build, install, then debug the user app)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main_user.dart",
+      "args": [
+        "--flavor",
+        "user"
+      ],
+      "preLaunchTask": "Build and install both flavors"
+    },
+    {
+      "name": "Pharmacy User (debug)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main_user.dart",
+      "args": [
+        "--flavor",
+        "user"
+      ]
+    },
+    {
+      "name": "Pharmacy User (profile)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main_user.dart",
+      "args": [
+        "--flavor",
+        "user"
+      ],
+      "flutterMode": "profile"
+    },
+    {
+      "name": "Pharmacy User (release)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main_user.dart",
+      "args": [
+        "--flavor",
+        "user"
+      ],
+      "flutterMode": "release"
+    },
+    {
+      "name": "Pharmacy Owner (debug)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main_owner.dart",
+      "args": [
+        "--flavor",
+        "owner"
+      ]
+    },
+    {
+      "name": "Pharmacy Owner (profile)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main_owner.dart",
+      "args": [
+        "--flavor",
+        "owner"
+      ],
+      "flutterMode": "profile"
+    },
+    {
+      "name": "Pharmacy Owner (release)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main_owner.dart",
+      "args": [
+        "--flavor",
+        "owner"
+      ],
+      "flutterMode": "release"
+    }
+  ]
+}

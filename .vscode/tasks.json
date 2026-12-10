@@ -1,0 +1,24 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build and install both flavors",
+      "type": "shell",
+      "command": "flutter build apk --debug --flavor user -t lib/main_user.dart && flutter build apk --debug --flavor owner -t lib/main_owner.dart && adb install -r build/app/outputs/flutter-apk/app-user-debug.apk && adb install -r build/app/outputs/flutter-apk/app-owner-debug.apk",
+      "options": {
+        "shell": {
+          "executable": "cmd.exe",
+          "args": [
+            "/d",
+            "/c"
+          ]
+        }
+      },
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}

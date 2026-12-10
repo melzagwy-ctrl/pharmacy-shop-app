@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "652803462482",
+    "project_id": "pharmacy-shop-13d99",
+    "storage_bucket": "pharmacy-shop-13d99.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:652803462482:android:ce95a2cb07a9235df6d68b",
+        "android_client_info": {
+          "package_name": "com.example.pharmacy_shop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDWJkIY0GRN8WIVzjGz2o-6oQYh0jMaHY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:652803462482:android:fb2efa1e8ccd3855f6d68b",
+        "android_client_info": {
+          "package_name": "com.example.pharmacy_shop.owner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDWJkIY0GRN8WIVzjGz2o-6oQYh0jMaHY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
